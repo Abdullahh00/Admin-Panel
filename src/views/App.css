@@ -1,0 +1,60 @@
+.filter-actions {
+    display: flex;
+    flex-direction: column;
+}
+.btn-filter {
+    white-space: nowrap;
+}
+
+
+.date-filter-row, .button-row {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.mb-2 {
+    margin-bottom: 16px; /* Adjust the margin as needed */
+}
+
+.mx-2 {
+    margin-left: 8px; /* Adjust the margin as needed */
+    margin-right: 8px; /* Adjust the margin as needed */
+}
+
+/* Apply a consistent box-sizing model */
+.date-input, .btn-filter, .btn-today, .btn-all {
+    box-sizing: border-box;
+}
+
+/* Standardize padding, font size, and possibly line height across inputs and buttons */
+.date-input, .btn-filter, .btn-today, .btn-all {
+    padding: 8px 12px; /* Adjust these values as needed */
+    font-size: 16px; /* Adjust this value as needed */
+    line-height: 1.5; /* Adjust this value as needed */
+    /* You may adjust font size and line height to ensure text fits well */
+}
+
+/* Explicitly set a consistent height if necessary */
+.date-input, .btn-filter, .btn-today, .btn-all {
+    height: 40px; /* Adjust this value as needed for a consistent height */
+}
+
+/* Additional styles for button appearance */
+.btn-filter, .btn-today, .btn-all {
+    border: 1px solid #007bff; /* Example border */
+    background-color: #ffffff; /* Example background color */
+    color: #007bff; /* Text color */
+    cursor: pointer; /* Change cursor on hover */
+}
+
+/* Hover effect for buttons */
+.btn-filter:hover, .btn-today:hover, .btn-all:hover {
+    background-color: #007bff; /* Change background color on hover */
+    color: #ffffff; /* Change text color on hover */
+}
+
+/* Adjust the margin-right for the date input specifically, if needed */
+.date-input {
+    margin-right: 8px; /* Adjust as needed */
+}
